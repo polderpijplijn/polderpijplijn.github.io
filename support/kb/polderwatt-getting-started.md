@@ -1,15 +1,15 @@
 ---
 layout: kb
-title_nl: Polderwatt — complete handleiding
-title_en: Polderwatt — complete setup guide
-title_de: Polderwatt — vollständige Anleitung
-title: Polderwatt — handleiding / guide
-description: What Polderwatt needs from Home Assistant and PlugChoice and why, how to connect, and what every screen does — including the experimental battery, tariff and heat-pump explorations.
+title_nl: PolderWatt — complete handleiding
+title_en: PolderWatt — complete setup guide
+title_de: PolderWatt — vollständige Anleitung
+title: PolderWatt — handleiding / guide
+description: What PolderWatt needs from Home Assistant and PlugChoice and why, how to connect, and what every screen does — including the experimental battery, tariff and heat-pump explorations.
 ---
 
 <div lang="nl" markdown="1">
 
-Polderwatt is een persoonlijk energie-dashboard dat gegevens leest uit **je eigen** Home
+PolderWatt is een persoonlijk energie-dashboard dat gegevens leest uit **je eigen** Home
 Assistant en, optioneel, je **PlugChoice**-laadpaal. Er zit geen account en geen
 cloud van ons tussen: de app praat alleen met de diensten die je zelf instelt, en
 je adres en tokens blijven op je toestel.
@@ -20,7 +20,7 @@ scherm toont.
 ## Wat je nodig hebt
 
 - Een draaiende **Home Assistant** met wat energie-sensoren (vereist).
-- De **Polderwatt**-app op je iPhone of iPad.
+- De **PolderWatt**-app op je iPhone of iPad.
 - Optioneel: een **PlugChoice**-account als je een slimme laadpaal hebt en die wilt
   zien en besturen.
 
@@ -32,10 +32,10 @@ voorbeeldgegevens, zonder dat je iets hoeft in te stellen.
 ## Stap 1 — Home Assistant (vereist)
 
 Home Assistant is het open-source platform voor woningautomatisering. Hieruit haalt
-Polderwatt **al je energiegegevens**. Je host het zelf; Polderwatt verbindt ermee via het
+PolderWatt **al je energiegegevens**. Je host het zelf; PolderWatt verbindt ermee via het
 lokale netwerkadres (of je Nabu Casa-adres) met een token dat je aanmaakt.
 
-### Wat Polderwatt uit Home Assistant leest, en waarom
+### Wat PolderWatt uit Home Assistant leest, en waarom
 
 | Gegeven | Gebruikt voor | Typische bron |
 |---------|---------------|---------------|
@@ -59,18 +59,18 @@ lokale netwerkadres (of je Nabu Casa-adres) met een token dat je aanmaakt.
 
 ### Aanbevolen Home Assistant-integraties
 
-Polderwatt leest standaard energie-entiteiten. Deze integraties vullen het dashboard:
+PolderWatt leest standaard energie-entiteiten. Deze integraties vullen het dashboard:
 
 - Een **P1-meter** — voor net, verbruik, teruglevering en gas. Getest met de
   HomeWizard P1-meter.
-- Een **zonnepanelen-integratie** — voor actueel zonvermogen en opbrengst. Polderwatt
+- Een **zonnepanelen-integratie** — voor actueel zonvermogen en opbrengst. PolderWatt
   herkent Enphase, SolarEdge, Fronius, SMA en Huawei SUN2000 automatisch, of je
   wijst de entiteiten met de hand aan.
 - Een **weer-integratie** (bijvoorbeeld Met.no of KNMI) — voor de uurlijkse
   bewolkingsvoorspelling en buitentemperatuur.
 - Een **thermostaat of warmtepomp** (climate-entiteit) — voor de binnentemperatuur.
 - Optioneel: **Electricity Maps** — voor het fossiele aandeel van het net.
-- Optioneel: **Forecast.Solar** — een zonvoorspelling (Polderwatt kan ook zijn eigen
+- Optioneel: **Forecast.Solar** — een zonvoorspelling (PolderWatt kan ook zijn eigen
   voorspelling leren van je gemeten productie over tijd).
 
 Wijken je entiteitsnamen af van de standaard, dan pas je ze aan onder
@@ -82,16 +82,16 @@ auto-detectieknop en een "kies uit lijst"-optie zodra je verbonden bent.
 ## Stap 2 — PlugChoice (optioneel, voor je laadpaal)
 
 PlugChoice is het laadplatform achter veel slimme laadpalen. Heb je er een, dan
-gebruikt Polderwatt PlugChoice voor de **live gegevens van je laadpaal** en om het
+gebruikt PolderWatt PlugChoice voor de **live gegevens van je laadpaal** en om het
 **laden te besturen**.
 
-### Wat Polderwatt uit PlugChoice leest, en waarom
+### Wat PolderWatt uit PlugChoice leest, en waarom
 
 - **Laadpaalstatus** (laden, gepauzeerd, beschikbaar, offline) en **live vermogen**
   — voor de laadpaaltegel en het detailscherm.
 - **Sessie-, vandaag- en historie-kWh** — voor de laadhistorie en sessiegrafieken.
 
-### Wat Polderwatt via PlugChoice kan besturen
+### Wat PolderWatt via PlugChoice kan besturen
 
 - Een laadsessie **starten** en **stoppen**.
 - De **laadlimiet instellen** met de schuif op het laadscherm. Let op: een
@@ -105,20 +105,20 @@ gebruikt Polderwatt PlugChoice voor de **live gegevens van je laadpaal** en om h
 > **live gemeten vermogen** er direct onder: verhoog de limiet en je ziet meteen
 > of de laadpaal echt volgt.
 
-> Start de eerste keer één sessie met je eigen laadpas. Polderwatt hergebruikt die pas
+> Start de eerste keer één sessie met je eigen laadpas. PolderWatt hergebruikt die pas
 > om latere sessies vanuit de app te starten, zodat je niets hoeft in te voeren.
 
 ### De PlugChoice-token ophalen
 
 Maak in je PlugChoice-account op **app.plugchoice.com** een *personal access token*
-aan en plak die in Polderwatt. Het token blijft op je toestel, en de laadpaalkoppeling
+aan en plak die in PolderWatt. Het token blijft op je toestel, en de laadpaalkoppeling
 is volledig optioneel.
 
 ---
 
 ## Stap 3 — Verbinden
 
-1. Open Polderwatt en ga naar **Instellingen**.
+1. Open PolderWatt en ga naar **Instellingen**.
 2. Open **Verbindingsinstellingen** en vul in:
    - het **adres** van je Home Assistant (lokaal), en optioneel het **Nabu
      Casa**-adres;
@@ -136,10 +136,13 @@ entiteiten zijn gevonden.
 
 ## Wat de schermen tonen
 
-Zodra je verbonden bent, heeft de app twee tabbladen: **Thuis** (het live
-dashboard) en **Analyses** (de wat-als-schattingen — zie
+Zodra je verbonden bent, heeft de app op de iPhone vijf tabbladen: **Overzicht**
+(het live dashboard), **Energie**, **Laden**, **Klimaat** en **Analyses** (de
+wat-als-schattingen — zie
 [Experimentele verkenningen](#experimental-explorations-the-analyses-tab)
-hieronder).
+hieronder). Op de iPad staan ze in een zijbalk. Op Android zijn het er twee:
+**Overzicht** en **Analyses**; energie, laden en klimaat open je daar via de
+tegels op het dashboard.
 
 Het dashboard heeft tegels die detailschermen openen:
 
@@ -169,7 +172,7 @@ Het dashboard heeft tegels die detailschermen openen:
 Het zonscherm toont hoeveel je panelen naar verwachting produceren — zowel het
 **verwachte totaal voor vandaag en morgen** als de vorm per uur die het "beste
 moment"-advies voedt. In plaats van te leunen op een generieke voorspeldienst,
-**leert Polderwatt zijn eigen voorspelling van je gemeten productie**, zodat het
+**leert PolderWatt zijn eigen voorspelling van je gemeten productie**, zodat het
 kalibreert op *jouw* dak: de echte capaciteit, oriëntatie, schaduw en
 omvormergedrag.
 
@@ -178,14 +181,14 @@ omvormergedrag.
 De voorspelling combineert twee dingen die de app na verloop van tijd leert:
 
 1. **Een heldere-hemel-omhullende** — voor elk uur van de dag de productie die je
-   panelen halen op een bijna heldere dag. Polderwatt leert dit uit je eigen gemeten
+   panelen halen op een bijna heldere dag. PolderWatt leert dit uit je eigen gemeten
    productie over een voortschrijdend venster van **28 dagen**.
 2. **Een wolk-transmissiecurve** — hoeveel de uurlijkse **bewolkingsvoorspelling**
-   van je weer-integratie (bijvoorbeeld Met.no) de productie vermindert. Polderwatt
+   van je weer-integratie (bijvoorbeeld Met.no) de productie vermindert. PolderWatt
    leert dit door dag na dag de *voorspelde* bewolking te vergelijken met wat je
    panelen werkelijk produceerden.
 
-Om een dag te voorspellen neemt Polderwatt de uurlijkse wolkenvoorspelling en
+Om een dag te voorspellen neemt PolderWatt de uurlijkse wolkenvoorspelling en
 vermenigvuldigt voor elk daglichtuur de heldere-hemelwaarde met de geleerde
 transmissie voor dat bewolkingsniveau, en telt de uren op. Omdat het leert tegen de
 *voorspelde* bewolking (niet de gemeten bewolking), absorbeert het model ook stil
@@ -194,7 +197,7 @@ de systematische afwijking van de weerdienst zelf.
 ### De verversing rond 3 uur 's nachts
 
 Zodat de voorspelling van vandaag niet afhangt van het moment waarop je toevallig
-de app opent, ververst en **bevriest Polderwatt de voorspelling van vandaag één keer,
+de app opent, ververst en **bevriest PolderWatt de voorspelling van vandaag één keer,
 vroeg in de ochtend (rond 3 uur)**, via een achtergrondtaak. Vanaf dat moment is
 het "verwacht vandaag"-cijfer het cijfer dat 's nachts is vastgelegd — een eerlijke,
 vaste voorspelling om de werkelijke productie van de dag mee te vergelijken. Kreeg
@@ -213,7 +216,7 @@ Een deel van de voorspellijn is **gestippeld** en een deel **doorgetrokken**, en
 het verschil doet ertoe:
 
 - Een **gestippelde** voorspellijn is *gereconstrueerd* — voor dagen voordat de app
-  elke ochtend een echte voorspelling begon vast te leggen, schat Polderwatt achteraf wat
+  elke ochtend een echte voorspelling begon vast te leggen, schat PolderWatt achteraf wat
   het *zou* hebben voorspeld. Het is een schatting, geen echte voorspelling.
 - Een **doorgetrokken** voorspellijn is een **echte, vooraf vastgezette voorspelling**
   — de waarde die die dag rond 3 uur 's nachts is vastgelegd, voordat de productie
@@ -226,7 +229,7 @@ echte test van de nauwkeurigheid van de voorspelling.
 ### Aan de slag en nauwkeurigheid over tijd
 
 Het model heeft gegevens nodig om te leren. In de **eerste week of twee** is de
-heldere-hemel-omhullende nog dun, dus valt Polderwatt terug op een grovere schatting op
+heldere-hemel-omhullende nog dun, dus valt PolderWatt terug op een grovere schatting op
 basis van de weersconditie uit de voorspelling (zonnig / half bewolkt / bewolkt /
 regenachtig) en wordt merkbaar scherper naarmate de productiehistorie groeit. De
 nauwkeurigheid zakt ook een tijdje **na een seizoenswisseling**, omdat de
@@ -253,7 +256,7 @@ Laat een veld leeg om dat cijfer te verbergen.
 
 ## Experimentele verkenningen (het Analyses-tabblad)
 
-Polderwatt bevat drie vooruitkijkende tools die **schatten** wat er *zou* kunnen gebeuren
+PolderWatt bevat drie vooruitkijkende tools die **schatten** wat er *zou* kunnen gebeuren
 als je je opstelling verandert. Ze staan samen in het aparte **Analyses**-tabblad,
 met de disclaimer bovenaan. Ze zijn bewust bij benadering en bedoeld om een gevoel
 voor de orde van grootte te geven — niet om een aankoop op te plannen.
@@ -293,7 +296,7 @@ iets kan schatten.
 
 ## Privacy
 
-Polderwatt verzamelt geen gegevens en bevat geen tracking of advertenties. Je adres en
+PolderWatt verzamelt geen gegevens en bevat geen tracking of advertenties. Je adres en
 tokens blijven versleuteld op je eigen toestel, en de app praat alleen met de
 diensten die je zelf instelt.
 
@@ -308,7 +311,7 @@ verbetering voor te stellen of een vraag te stellen.
 
 <div lang="en" markdown="1">
 
-Polderwatt is a personal energy dashboard that reads data from **your own** Home
+PolderWatt is a personal energy dashboard that reads data from **your own** Home
 Assistant and, optionally, your **PlugChoice** charger. There is no account and no
 cloud of ours in between: the app talks only to the services you set up yourself,
 and your address and tokens stay on your device.
@@ -319,7 +322,7 @@ every screen shows.
 ## What you need
 
 - A running **Home Assistant** with some energy sensors (required).
-- The **Polderwatt** app on your iPhone or iPad.
+- The **PolderWatt** app on your iPhone or iPad.
 - Optional: a **PlugChoice** account if you have a smart charger and want to see
   and control it.
 
@@ -330,11 +333,11 @@ app then shows example data, with nothing to set up.
 
 ## Step 1 — Home Assistant (required)
 
-Home Assistant is the open-source home-automation platform. It's where Polderwatt gets
-**all your energy data**. You host it yourself; Polderwatt connects to it over its
+Home Assistant is the open-source home-automation platform. It's where PolderWatt gets
+**all your energy data**. You host it yourself; PolderWatt connects to it over its
 local network address (or your Nabu Casa remote address) using a token you create.
 
-### What Polderwatt reads from Home Assistant, and why
+### What PolderWatt reads from Home Assistant, and why
 
 | Data | Used for | Typical source |
 |------|----------|----------------|
@@ -358,18 +361,18 @@ local network address (or your Nabu Casa remote address) using a token you creat
 
 ### Recommended Home Assistant integrations
 
-Polderwatt reads standard energy entities. These integrations populate the dashboard:
+PolderWatt reads standard energy entities. These integrations populate the dashboard:
 
 - A **P1 meter** — for grid, usage, feed-in and gas. Tested with the HomeWizard
   P1 meter.
-- A **solar panel integration** — for current solar power and production. Polderwatt
+- A **solar panel integration** — for current solar power and production. PolderWatt
   recognises Enphase, SolarEdge, Fronius, SMA and Huawei SUN2000 automatically,
   or you can point it at the entities by hand.
 - A **weather integration** (for example Met.no or KNMI) — for the hourly cloud
   forecast and outdoor temperature.
 - A **thermostat or heat pump** (climate entity) — for the indoor temperature.
 - Optional: **Electricity Maps** — for the fossil share of the grid.
-- Optional: **Forecast.Solar** — a solar forecast (Polderwatt can also learn its own
+- Optional: **Forecast.Solar** — a solar forecast (PolderWatt can also learn its own
   forecast from your measured production over time).
 
 If your entity names differ from the defaults, you can change them under
@@ -381,17 +384,17 @@ auto-detect button, and a "pick from list" option once you're connected.
 ## Step 2 — PlugChoice (optional, for your charger)
 
 PlugChoice is the charging platform behind many smart chargers. If you have one,
-Polderwatt uses PlugChoice for the **live data of your charger** and to **control
+PolderWatt uses PlugChoice for the **live data of your charger** and to **control
 charging**.
 
-### What Polderwatt reads from PlugChoice, and why
+### What PolderWatt reads from PlugChoice, and why
 
 - **Charger status** (charging, paused, available, offline) and **live power** —
   for the charger tile and detail screen.
 - **Session, today and history kWh** — for the charging history and session
   charts.
 
-### What Polderwatt can control via PlugChoice
+### What PolderWatt can control via PlugChoice
 
 - **Start** and **stop** a charging session.
 - **Set the charge limit** with the slider on the charging screen. Note: a charge
@@ -405,21 +408,21 @@ charging**.
 > measured power** right below it: raise the limit and you can immediately see
 > whether the charger actually follows.
 
-> The first time, start a session once with your own charge card. Polderwatt reuses
+> The first time, start a session once with your own charge card. PolderWatt reuses
 > that card to start later sessions from the app, so you don't have to enter
 > anything.
 
 ### Getting the PlugChoice token
 
 In your PlugChoice account at **app.plugchoice.com**, create a *personal access
-token* and paste it into Polderwatt. The token stays on your device, and the charger
+token* and paste it into PolderWatt. The token stays on your device, and the charger
 connection is entirely optional.
 
 ---
 
 ## Step 3 — Connecting
 
-1. Open Polderwatt and go to **Settings**.
+1. Open PolderWatt and go to **Settings**.
 2. Open **Connection settings** and fill in:
    - your Home Assistant **address** (local), and optionally the **Nabu Casa**
      remote address;
@@ -437,9 +440,13 @@ entities were found.
 
 ## What the screens show
 
-Once connected, the app has two tabs: **Thuis** (the live dashboard) and
-**Analyses** (the what-if estimates — see
+Once connected, the app has five tabs on iPhone: **Overview** (the live
+dashboard), **Energy**, **Charging**, **Climate** and **Analysis** (the what-if
+estimates — see
 [Experimental explorations](#experimental-explorations-the-analyses-tab) below).
+On iPad they sit in a sidebar. On Android there are two: **Overview** and
+**Analysis**; there you open energy, charging and climate from the dashboard
+tiles.
 
 The dashboard has tiles that open detailed screens:
 
@@ -468,7 +475,7 @@ The dashboard has tiles that open detailed screens:
 
 The solar screen shows how much your panels are expected to produce — both the
 **expected total for today and tomorrow** and the per-hour shape that feeds the
-"best time" advice. Instead of relying on a generic forecast service, Polderwatt
+"best time" advice. Instead of relying on a generic forecast service, PolderWatt
 **learns its own forecast from your measured production**, so it calibrates to
 *your* roof: its real capacity, orientation, shading and inverter behaviour.
 
@@ -477,14 +484,14 @@ The solar screen shows how much your panels are expected to produce — both the
 The forecast combines two things the app learns over time:
 
 1. **A clear-sky envelope** — for each hour of the day, the production your panels
-   reach on a near-clear day. Polderwatt learns this from your own measured production
+   reach on a near-clear day. PolderWatt learns this from your own measured production
    over a rolling **28-day** window.
 2. **A cloud-transmission curve** — how much the hourly **cloud-cover forecast**
-   from your weather integration (for example Met.no) reduces production. Polderwatt
+   from your weather integration (for example Met.no) reduces production. PolderWatt
    learns this by comparing, day after day, the *forecast* cloud cover against what
    your panels actually produced.
 
-To predict a day, Polderwatt takes the hourly cloud forecast and, for each daylight
+To predict a day, PolderWatt takes the hourly cloud forecast and, for each daylight
 hour, multiplies the clear-sky value by the learned transmission for that cloud
 level, then adds the hours up. Because it learns against the *forecast* cloud (not
 the measured cloud), the model also quietly absorbs the systematic bias of the
@@ -493,7 +500,7 @@ weather service itself.
 ### The ~3 AM background refresh
 
 So that today's forecast doesn't depend on the moment you happen to open the app,
-Polderwatt refreshes and **freezes today's forecast once, early in the morning (around
+PolderWatt refreshes and **freezes today's forecast once, early in the morning (around
 3 AM)**, using a background task. From then on, the "expected today" figure is the
 one that was locked in overnight — a fair, fixed prediction to compare the day's
 real production against. If the background task didn't get a chance to run (for
@@ -511,7 +518,7 @@ Part of the predicted line is **dashed** and part is **solid**, and the differen
 matters:
 
 - A **dashed** predicted line is *reconstructed* — for days before the app started
-  freezing a real forecast each morning, Polderwatt estimates afterwards what it *would*
+  freezing a real forecast each morning, PolderWatt estimates afterwards what it *would*
   have predicted. It's a best-effort estimate, not a real prediction.
 - A **solid** predicted line is a **real, pre-frozen forecast** — the value that was
   actually locked in around 3 AM that day, before production was known.
@@ -523,7 +530,7 @@ accuracy.
 ### Getting started and accuracy over time
 
 The model needs data to learn. In the **first week or two** the clear-sky envelope
-is still thin, so Polderwatt falls back to a coarser estimate based on the forecast's
+is still thin, so PolderWatt falls back to a coarser estimate based on the forecast's
 weather condition (sunny / partly cloudy / cloudy / rainy) and gets noticeably
 sharper as production history builds up. Accuracy also dips for a while **after a
 season change**, because the envelope has to relearn the new sun height. A longer
@@ -547,10 +554,11 @@ Leave a field blank to hide that figure.
 
 ---
 
-## Experimental explorations (the Analyses tab)
+## Experimental explorations (the Analysis tab)
+{: #experimental-explorations-the-analyses-tab}
 
-Polderwatt includes three forward-looking tools that **estimate** what *could* happen
-if you changed your setup. They live together in the separate **Analyses** tab,
+PolderWatt includes three forward-looking tools that **estimate** what *could* happen
+if you changed your setup. They live together in the separate **Analysis** tab,
 with the disclaimer shown right at the top. They are deliberately approximate and
 meant to give a feel for the order of magnitude — not to plan a purchase on.
 
@@ -587,7 +595,7 @@ season of data is needed before it can estimate anything.
 
 ## Privacy
 
-Polderwatt collects no data and contains no tracking or ads. Your address and tokens
+PolderWatt collects no data and contains no tracking or ads. Your address and tokens
 stay encrypted on your own device, and the app only talks to the services you set
 up yourself.
 
@@ -602,7 +610,7 @@ improvement or ask a question.
 
 <div lang="de" markdown="1">
 
-Polderwatt ist ein persönliches Energie-Dashboard, das Daten aus **deinem eigenen** Home
+PolderWatt ist ein persönliches Energie-Dashboard, das Daten aus **deinem eigenen** Home
 Assistant und optional aus deiner **PlugChoice**-Ladestation liest. Es gibt kein
 Konto und keine Cloud von uns dazwischen: Die App spricht nur mit den Diensten, die
 du selbst einrichtest, und Adresse und Tokens bleiben auf deinem Gerät.
@@ -617,7 +625,7 @@ und was jeder Bildschirm zeigt.
 ## Was du brauchst
 
 - Einen laufenden **Home Assistant** mit einigen Energiesensoren (erforderlich).
-- Die App **Polderwatt** auf deinem iPhone oder iPad.
+- Die App **PolderWatt** auf deinem iPhone oder iPad.
 - Optional: ein **PlugChoice**-Konto, wenn du eine smarte Ladestation hast und sie
   sehen und steuern willst.
 
@@ -628,12 +636,12 @@ zeigt dann Beispieldaten, ohne dass du etwas einrichten musst.
 
 ## Schritt 1 — Home Assistant (erforderlich)
 
-Home Assistant ist die Open-Source-Plattform für Hausautomation. Von dort holt Polderwatt
-**alle deine Energiedaten**. Du betreibst ihn selbst; Polderwatt verbindet sich über seine
+Home Assistant ist die Open-Source-Plattform für Hausautomation. Von dort holt PolderWatt
+**alle deine Energiedaten**. Du betreibst ihn selbst; PolderWatt verbindet sich über seine
 lokale Netzwerkadresse (oder deine Nabu-Casa-Adresse) mit einem Token, den du
 erstellst.
 
-### Was Polderwatt aus Home Assistant liest, und warum
+### Was PolderWatt aus Home Assistant liest, und warum
 
 | Daten | Wofür | Typische Quelle |
 |------|----------|----------------|
@@ -657,11 +665,11 @@ erstellst.
 
 ### Empfohlene Home-Assistant-Integrationen
 
-Polderwatt liest Standard-Energie-Entitäten. Diese Integrationen füllen das Dashboard:
+PolderWatt liest Standard-Energie-Entitäten. Diese Integrationen füllen das Dashboard:
 
 - Ein **P1-Zähler** — für Netz, Verbrauch, Einspeisung und Gas. Getestet mit dem
   HomeWizard-P1-Zähler.
-- Eine **Solaranlagen-Integration** — für aktuelle Solarleistung und Ertrag. Polderwatt
+- Eine **Solaranlagen-Integration** — für aktuelle Solarleistung und Ertrag. PolderWatt
   erkennt Enphase, SolarEdge, Fronius, SMA und Huawei SUN2000 automatisch, oder du
   gibst die Entitäten von Hand an.
 - Eine **Wetter-Integration** (zum Beispiel Met.no oder KNMI) — für die stündliche
@@ -669,7 +677,7 @@ Polderwatt liest Standard-Energie-Entitäten. Diese Integrationen füllen das Da
 - Ein **Thermostat oder eine Wärmepumpe** (climate-Entität) — für die
   Innentemperatur.
 - Optional: **Electricity Maps** — für den fossilen Anteil im Netz.
-- Optional: **Forecast.Solar** — eine Solarprognose (Polderwatt kann mit der Zeit auch
+- Optional: **Forecast.Solar** — eine Solarprognose (PolderWatt kann mit der Zeit auch
   eine eigene Prognose aus deinem gemessenen Ertrag lernen).
 
 Heißen deine Entitäten anders als die Standardnamen, kannst du sie unter
@@ -682,17 +690,17 @@ Liste.
 ## Schritt 2 — PlugChoice (optional, für deine Ladestation)
 
 PlugChoice ist die Ladeplattform hinter vielen smarten Ladestationen. Hast du eine,
-nutzt Polderwatt PlugChoice für die **Live-Daten deiner Ladestation** und um **das Laden
+nutzt PolderWatt PlugChoice für die **Live-Daten deiner Ladestation** und um **das Laden
 zu steuern**.
 
-### Was Polderwatt aus PlugChoice liest, und warum
+### Was PolderWatt aus PlugChoice liest, und warum
 
 - **Status der Ladestation** (lädt, pausiert, verfügbar, offline) und **Live-Leistung**
   — für die Kachel und den Detailbildschirm der Ladestation.
 - **kWh pro Sitzung, heute und im Verlauf** — für den Ladeverlauf und die
   Sitzungsdiagramme.
 
-### Was Polderwatt über PlugChoice steuern kann
+### Was PolderWatt über PlugChoice steuern kann
 
 - Eine Ladesitzung **starten** und **stoppen**.
 - **Das Ladelimit einstellen** mit dem Schieberegler auf dem Lade-Bildschirm.
@@ -706,21 +714,21 @@ zu steuern**.
 > Schieberegler direkt darunter die **live gemessene Leistung**: Erhöhst du das Limit,
 > siehst du sofort, ob die Ladestation tatsächlich folgt.
 
-> Starte beim ersten Mal einmal eine Sitzung mit deiner eigenen Ladekarte. Polderwatt
+> Starte beim ersten Mal einmal eine Sitzung mit deiner eigenen Ladekarte. PolderWatt
 > verwendet diese Karte wieder, um spätere Sitzungen aus der App zu starten, sodass
 > du nichts eingeben musst.
 
 ### Den PlugChoice-Token besorgen
 
 Erstelle in deinem PlugChoice-Konto auf **app.plugchoice.com** einen *Personal Access
-Token* und füge ihn in Polderwatt ein. Der Token bleibt auf deinem Gerät, und die
+Token* und füge ihn in PolderWatt ein. Der Token bleibt auf deinem Gerät, und die
 Verbindung zur Ladestation ist völlig optional.
 
 ---
 
 ## Schritt 3 — Verbinden
 
-1. Öffne Polderwatt und geh zu **Settings**.
+1. Öffne PolderWatt und geh zu **Settings**.
 2. Öffne **Connection settings** und trage ein:
    - die **Adresse** deines Home Assistant (lokal) und optional die
      **Nabu-Casa**-Adresse von außen;
@@ -738,9 +746,13 @@ Entitäten gefunden wurden.
 
 ## Was die Bildschirme zeigen
 
-Nach dem Verbinden hat die App zwei Tabs: **Thuis** (das Live-Dashboard) und
-**Analyses** (die Was-wäre-wenn-Schätzungen — siehe
-[Experimentelle Erkundungen](#experimentelle-erkundungen) unten).
+Nach dem Verbinden hat die App auf dem iPhone fünf Tabs: **Overview** (das
+Live-Dashboard), **Energy**, **Charging**, **Climate** und **Analysis** (die
+Was-wäre-wenn-Schätzungen — siehe
+[Experimentelle Erkundungen](#experimentelle-erkundungen) unten). Auf dem iPad
+stehen sie in einer Seitenleiste. Unter Android sind es zwei: **Overview** und
+**Analysis**; Energie, Laden und Klima öffnest du dort über die Kacheln im
+Dashboard.
 
 Das Dashboard hat Kacheln, die Detailbildschirme öffnen:
 
@@ -771,7 +783,7 @@ Das Dashboard hat Kacheln, die Detailbildschirme öffnen:
 Der Solar-Bildschirm zeigt, wie viel deine Module voraussichtlich erzeugen — sowohl
 die **erwartete Summe für heute und morgen** als auch den stündlichen Verlauf, der in
 den Rat „bester Moment“ einfließt. Statt sich auf einen allgemeinen Prognosedienst zu
-verlassen, **lernt Polderwatt seine eigene Prognose aus deinem gemessenen Ertrag** und
+verlassen, **lernt PolderWatt seine eigene Prognose aus deinem gemessenen Ertrag** und
 kalibriert sich so auf *dein* Dach: seine echte Leistung, Ausrichtung, Verschattung
 und das Verhalten des Wechselrichters.
 
@@ -780,14 +792,14 @@ und das Verhalten des Wechselrichters.
 Die Prognose kombiniert zwei Dinge, die die App mit der Zeit lernt:
 
 1. **Eine Klarhimmel-Hüllkurve** — für jede Stunde des Tages der Ertrag, den deine
-   Module an einem nahezu wolkenlosen Tag erreichen. Polderwatt lernt das aus deinem
+   Module an einem nahezu wolkenlosen Tag erreichen. PolderWatt lernt das aus deinem
    eigenen gemessenen Ertrag über ein gleitendes Fenster von **28 Tagen**.
 2. **Eine Wolken-Durchlasskurve** — wie stark die stündliche **Bewölkungsprognose**
-   deiner Wetter-Integration (zum Beispiel Met.no) den Ertrag mindert. Polderwatt lernt
+   deiner Wetter-Integration (zum Beispiel Met.no) den Ertrag mindert. PolderWatt lernt
    das, indem es Tag für Tag die *vorhergesagte* Bewölkung mit dem vergleicht, was
    deine Module tatsächlich erzeugt haben.
 
-Um einen Tag vorherzusagen, nimmt Polderwatt die stündliche Wolkenprognose und multipliziert
+Um einen Tag vorherzusagen, nimmt PolderWatt die stündliche Wolkenprognose und multipliziert
 für jede Tageslichtstunde den Klarhimmel-Wert mit dem gelernten Durchlass für diese
 Bewölkung, dann summiert es die Stunden. Weil es gegen die *vorhergesagte* (nicht die
 gemessene) Bewölkung lernt, schluckt das Modell nebenbei auch die systematische
@@ -796,7 +808,7 @@ Abweichung des Wetterdienstes selbst.
 ### Die Aktualisierung gegen 3 Uhr morgens
 
 Damit die heutige Prognose nicht davon abhängt, wann du die App gerade öffnest,
-aktualisiert Polderwatt die heutige Prognose **einmal früh am Morgen (gegen 3 Uhr) und
+aktualisiert PolderWatt die heutige Prognose **einmal früh am Morgen (gegen 3 Uhr) und
 schreibt sie fest**, mit einer Hintergrundaufgabe. Ab dann ist der Wert „erwartet
 heute“ der, der über Nacht festgelegt wurde — eine faire, feste Vorhersage, an der sich
 der echte Ertrag des Tages messen lässt. Kam die Hintergrundaufgabe nicht zum Zug (zum
@@ -814,7 +826,7 @@ Ein Teil der Vorhersagelinie ist **gestrichelt** und ein Teil **durchgezogen**, 
 Unterschied zählt:
 
 - Eine **gestrichelte** Vorhersagelinie ist *rekonstruiert* — für Tage, bevor die App
-  jeden Morgen eine echte Prognose festschrieb, schätzt Polderwatt nachträglich, was sie
+  jeden Morgen eine echte Prognose festschrieb, schätzt PolderWatt nachträglich, was sie
   vorhergesagt *hätte*. Das ist eine bestmögliche Schätzung, keine echte Vorhersage.
 - Eine **durchgezogene** Vorhersagelinie ist eine **echte, vorab festgeschriebene
   Prognose** — der Wert, der an diesem Tag gegen 3 Uhr tatsächlich festgelegt wurde,
@@ -826,7 +838,7 @@ Vorhersagen**. Nur der durchgezogene Teil ist ein echter Test der Prognosegenaui
 ### Der Anfang und die Genauigkeit mit der Zeit
 
 Das Modell braucht Daten zum Lernen. In den **ersten ein bis zwei Wochen** ist die
-Klarhimmel-Hüllkurve noch dünn, deshalb greift Polderwatt auf eine gröbere Schätzung nach
+Klarhimmel-Hüllkurve noch dünn, deshalb greift PolderWatt auf eine gröbere Schätzung nach
 der vorhergesagten Wetterlage zurück (sonnig / teils bewölkt / bewölkt / Regen) und
 wird mit wachsendem Ertragsverlauf spürbar genauer. Auch **nach einem
 Jahreszeitenwechsel** sinkt die Genauigkeit eine Weile, weil die Hüllkurve den neuen
@@ -851,12 +863,12 @@ Lass ein Feld leer, um diesen Wert auszublenden.
 
 ---
 
-## Experimentelle Erkundungen (der Tab „Analyses“)
+## Experimentelle Erkundungen (der Tab „Analysis“)
 {: #experimentelle-erkundungen}
 
-Polderwatt enthält drei vorausschauende Werkzeuge, die **schätzen**, was passieren
+PolderWatt enthält drei vorausschauende Werkzeuge, die **schätzen**, was passieren
 *könnte*, wenn du deine Ausstattung änderst. Sie stehen zusammen im eigenen Tab
-**Analyses**, mit dem Hinweis ganz oben. Sie sind bewusst grob und sollen ein Gefühl
+**Analysis**, mit dem Hinweis ganz oben. Sie sind bewusst grob und sollen ein Gefühl
 für die Größenordnung geben — nicht, um einen Kauf darauf zu planen.
 
 > **⚠️ Diese Funktionen sind experimentell. Daraus lassen sich keine Rechte ableiten.**
@@ -893,7 +905,7 @@ mindestens eine volle Heizperiode an Daten, bevor sie etwas schätzen kann.
 
 ## Datenschutz
 
-Polderwatt sammelt keine Daten und enthält weder Tracking noch Werbung. Adresse und Tokens
+PolderWatt sammelt keine Daten und enthält weder Tracking noch Werbung. Adresse und Tokens
 bleiben verschlüsselt auf deinem eigenen Gerät, und die App spricht nur mit den
 Diensten, die du selbst einrichtest.
 

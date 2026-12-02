@@ -44,7 +44,7 @@ hoe iPadOS de leesweergave onderbreekt: vergrendel dan het scherm, dan gaat het
 voorlezen door. Audioboeken hebben hier geen last van en spelen overal op beide
 toestellen.
 
-## Wat betekenen de stippellijnen in de zon-nauwkeurigheidsgrafiek van Polderwatt?
+## Wat betekenen de stippellijnen in de zon-nauwkeurigheidsgrafiek van PolderWatt?
 
 Een **stippellijn** voor de voorspelling is achteraf gereconstrueerd — een
 schatting van wat de app *zou* hebben voorspeld voordat ze elke ochtend een echte
@@ -97,7 +97,7 @@ app. On **iPad** that specific case doesn't work due to a system limitation in
 how iPadOS suspends the reading view: lock the screen instead, and the narration
 carries on. Audiobooks are unaffected and play everywhere on both devices.
 
-## What do the dashed lines in the Polderwatt solar accuracy chart mean?
+## What do the dashed lines in the PolderWatt solar accuracy chart mean?
 
 A **dashed** predicted line is reconstructed afterwards — an estimate of what the
 app *would* have predicted before it started freezing a real forecast each
@@ -150,7 +150,7 @@ Auf dem **iPad** klappt genau dieser Fall wegen einer Systemeinschränkung nicht
 iPadOS die Leseansicht anhält: Sperre stattdessen den Bildschirm, dann liest die App
 weiter. Hörbücher sind davon nicht betroffen und spielen auf beiden Geräten überall.
 
-## Was bedeuten die gestrichelten Linien im Solar-Genauigkeitsdiagramm von Polderwatt?
+## Was bedeuten die gestrichelten Linien im Solar-Genauigkeitsdiagramm von PolderWatt?
 
 Eine **gestrichelte** Vorhersagelinie wird nachträglich rekonstruiert — eine
 Schätzung dessen, was die App vorhergesagt *hätte*, bevor sie jeden Morgen eine echte
