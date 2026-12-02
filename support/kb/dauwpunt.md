@@ -4,7 +4,7 @@ title_nl: Dauwpunt — wat het is en waarom het bij ventileren telt
 title_en: Dew point — what it is and why it matters for ventilation
 title_de: Taupunkt — was er ist und warum er beim Lüften zählt
 title: Dauwpunt / Dew point
-description: What dew point is, why relative humidity misleads when comparing indoor and outdoor air, and how Thuis uses it for the ventilation tip and condensation risk.
+description: What dew point is, why relative humidity misleads when comparing indoor and outdoor air, and how Polderwatt uses it for the ventilation tip and condensation risk.
 ---
 
 <div lang="nl" markdown="1">
@@ -46,7 +46,7 @@ Diezelfde 15 °C klinkt milder, maar bij 90% haal je juist vocht naar binnen: je
 koelt af én maakt het klammer. Op de procenten afgaan kan dus beide kanten op
 fout gaan; op het dauwpunt afgaan klopt altijd.
 
-## Hoe Thuis het gebruikt
+## Hoe Polderwatt het gebruikt
 
 De ventilatietip op het dashboard keek vroeger alleen of het buiten koeler was.
 Nu kijkt hij naar allebei:
@@ -71,7 +71,7 @@ meetruis aan en uit springen.
 
 Zijn er geen vochtsensoren, dan valt de tip terug op alleen de temperatuur.
 
-Dit artikel hoort bij de **[complete handleiding van Thuis](thuis-getting-started.html)**;
+Dit artikel hoort bij de **[complete handleiding van Polderwatt](polderwatt-getting-started.html)**;
 daar staat hoe je de sensoren koppelt en de ventilatietip instelt.
 
 Op het Klimaat-scherm staat het dauwpunt bij elke sensor, binnen en buiten, zodat
@@ -149,7 +149,7 @@ That same 15 °C sounds milder, but at 90% you're bringing moisture in: you cool
 the room and make it clammier. Going by percentages can mislead you in either
 direction; going by dew point never does.
 
-## How Thuis uses it
+## How Polderwatt uses it
 
 The dashboard's ventilation tip used to check only whether it was cooler
 outside. Now it checks both:
@@ -173,7 +173,7 @@ off — without a margin the tip would flicker on and off on measurement noise.
 
 With no humidity sensors available, the tip falls back to temperature alone.
 
-This article accompanies the **[complete Thuis guide](thuis-getting-started.html)**,
+This article accompanies the **[complete Polderwatt guide](polderwatt-getting-started.html)**,
 which covers connecting the sensors and setting up the ventilation tip.
 
 The Climate screen shows the dew point for every sensor, indoors and out, so you
@@ -249,7 +249,7 @@ Dieselben 15 °C klingen milder, aber bei 90 % holst du Feuchtigkeit herein: Du 
 den Raum und machst ihn klammer. Wer nach Prozenten geht, kann sich in beide
 Richtungen täuschen; wer nach dem Taupunkt geht, nie.
 
-## Wie Thuis ihn nutzt
+## Wie Polderwatt ihn nutzt
 
 Der Lüftungstipp im Dashboard prüfte früher nur, ob es draußen kühler war. Jetzt
 prüft er beides:
@@ -274,7 +274,7 @@ Tipp durch Messrauschen ständig an- und ausgehen.
 
 Ohne Feuchtigkeitssensoren greift der Tipp nur auf die Temperatur zurück.
 
-Dieser Artikel gehört zur **[vollständigen Thuis-Anleitung](thuis-getting-started.html)**,
+Dieser Artikel gehört zur **[vollständigen Polderwatt-Anleitung](polderwatt-getting-started.html)**,
 die das Anbinden der Sensoren und das Einrichten des Lüftungstipps behandelt.
 
 Der Klima-Bildschirm zeigt den Taupunkt für jeden Sensor, drinnen und draußen, damit

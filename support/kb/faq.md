@@ -44,7 +44,7 @@ hoe iPadOS de leesweergave onderbreekt: vergrendel dan het scherm, dan gaat het
 voorlezen door. Audioboeken hebben hier geen last van en spelen overal op beide
 toestellen.
 
-## Wat betekenen de stippellijnen in de zon-nauwkeurigheidsgrafiek van Thuis?
+## Wat betekenen de stippellijnen in de zon-nauwkeurigheidsgrafiek van Polderwatt?
 
 Een **stippellijn** voor de voorspelling is achteraf gereconstrueerd — een
 schatting van wat de app *zou* hebben voorspeld voordat ze elke ochtend een echte
@@ -52,7 +52,7 @@ voorspelling begon vast te leggen. Een **doorgetrokken** voorspellijn is een
 echte, vooraf vastgezette voorspelling (rond 3 uur 's nachts vastgelegd, voordat
 de opbrengst bekend was). Het punt waar de lijn doorgetrokken wordt, is waar de
 echte voorspellingen beginnen. Zie
-[De zelflerende zonvoorspelling](/support/kb/thuis-getting-started.html#the-self-learning-solar-forecast)
+[De zelflerende zonvoorspelling](/support/kb/polderwatt-getting-started.html#the-self-learning-solar-forecast)
 voor de volledige uitleg.
 
 ## Welke versie heb ik?
@@ -97,14 +97,14 @@ app. On **iPad** that specific case doesn't work due to a system limitation in
 how iPadOS suspends the reading view: lock the screen instead, and the narration
 carries on. Audiobooks are unaffected and play everywhere on both devices.
 
-## What do the dashed lines in the Thuis solar accuracy chart mean?
+## What do the dashed lines in the Polderwatt solar accuracy chart mean?
 
 A **dashed** predicted line is reconstructed afterwards — an estimate of what the
 app *would* have predicted before it started freezing a real forecast each
 morning. A **solid** predicted line is a real, pre-frozen forecast (locked in
 around 3 AM, before production was known). The point where the line turns solid is
 where genuine predictions begin. See
-[The self-learning solar forecast](/support/kb/thuis-getting-started.html#the-self-learning-solar-forecast)
+[The self-learning solar forecast](/support/kb/polderwatt-getting-started.html#the-self-learning-solar-forecast)
 for the full explanation.
 
 ## Which version do I have?
@@ -150,14 +150,14 @@ Auf dem **iPad** klappt genau dieser Fall wegen einer Systemeinschränkung nicht
 iPadOS die Leseansicht anhält: Sperre stattdessen den Bildschirm, dann liest die App
 weiter. Hörbücher sind davon nicht betroffen und spielen auf beiden Geräten überall.
 
-## Was bedeuten die gestrichelten Linien im Solar-Genauigkeitsdiagramm von Thuis?
+## Was bedeuten die gestrichelten Linien im Solar-Genauigkeitsdiagramm von Polderwatt?
 
 Eine **gestrichelte** Vorhersagelinie wird nachträglich rekonstruiert — eine
 Schätzung dessen, was die App vorhergesagt *hätte*, bevor sie jeden Morgen eine echte
 Prognose festschrieb. Eine **durchgezogene** Vorhersagelinie ist eine echte, vorab
 festgeschriebene Prognose (gegen 3 Uhr morgens fixiert, bevor der Ertrag bekannt war).
 Wo die Linie durchgezogen wird, beginnen die echten Vorhersagen. Siehe
-[Die selbstlernende Solarprognose](/support/kb/thuis-getting-started.html#die-selbstlernende-solarprognose)
+[Die selbstlernende Solarprognose](/support/kb/polderwatt-getting-started.html#die-selbstlernende-solarprognose)
 für die vollständige Erklärung.
 
 ## Welche Version habe ich?
