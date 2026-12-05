@@ -5,7 +5,13 @@
         "appIDs": ["YTT9BY97X2.nl.maarten.grimmoryreader"],
         "components": [
           { "/": "/grim-reader/continue", "comment": "Grim Reader: verder lezen (GrimmoryReader#548)" },
-          { "/": "/grim-reader/continue/" }
+          { "/": "/grim-reader/continue/" },
+          { "/": "/grim-reader/listen", "comment": "Grim Reader: verder luisteren (GrimmoryReader#551)" },
+          { "/": "/grim-reader/listen/" },
+          { "/": "/grim-reader/search", "comment": "Grim Reader: boeken zoeken (GrimmoryReader#551)" },
+          { "/": "/grim-reader/search/" },
+          { "/": "/grim-reader/overview", "comment": "Grim Reader: leesoverzicht (GrimmoryReader#551)" },
+          { "/": "/grim-reader/overview/" }
         ]
       }
     ]
