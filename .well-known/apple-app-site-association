@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YTT9BY97X2.nl.maarten.grimmoryreader"],
+        "components": [
+          { "/": "/grim-reader/continue", "comment": "Grim Reader: verder lezen (GrimmoryReader#548)" },
+          { "/": "/grim-reader/continue/" }
+        ]
+      }
+    ]
+  }
+}
