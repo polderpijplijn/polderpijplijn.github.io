@@ -242,6 +242,7 @@ Elke actie vraagt eerst om bevestiging.
 <nav class="chapter-nav" aria-label="Hoofdstukken">
   <a href="instellingen.html">‹ Instellingen</a>
   <a href="index.html">Inhoud</a>
+  <a href="app-links.html">App-links ›</a>
 </nav>
 
 </div>
@@ -471,6 +472,7 @@ Each action asks you to confirm first.
 <nav class="chapter-nav" aria-label="Chapters">
   <a href="instellingen.html">‹ Settings</a>
   <a href="index.html">Contents</a>
+  <a href="app-links.html">App links ›</a>
 </nav>
 
 </div>
@@ -718,6 +720,7 @@ Jede Aktion bittet zuerst um Bestätigung.
 <nav class="chapter-nav" aria-label="Kapitel">
   <a href="instellingen.html">‹ Einstellungen</a>
   <a href="index.html">Inhalt</a>
+  <a href="app-links.html">App-Links ›</a>
 </nav>
 
 </div>

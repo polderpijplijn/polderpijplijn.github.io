@@ -31,6 +31,8 @@ openen.
     - [Taal, privacy en meer](instellingen.html#taal-nl)
 3. [Bibliotheekbeheer](bibliotheekbeheer.html) — gegevens verbeteren, opschonen en
    samenvoegen, onderhoud
+4. [App-links](app-links.html) — Grim Reader openen vanuit een link, ook vanuit
+   ChatGPT of Claude
 
 Binnenkort: lezen (EPUB, PDF, strips), luisterboeken en voorlezen, en je
 bibliotheek ordenen met favorieten en collecties.
@@ -62,6 +64,8 @@ This guide follows version 5.87 of the app. Tap a chapter to open it.
     - [Language, privacy and more](instellingen.html#taal-en)
 3. [Library management](bibliotheekbeheer.html) — improving data, cleaning up and
    merging, maintenance
+4. [App links](app-links.html) — open Grim Reader from a link, including from
+   ChatGPT or Claude
 
 Coming soon: reading (EPUB, PDF, comics), audiobooks and read-aloud, and
 organizing your library with favorites and collections.
@@ -94,6 +98,8 @@ Diese Anleitung folgt Version 5.87 der App. Tippe auf ein Kapitel, um es zu öff
     - [Sprache, Datenschutz und mehr](instellingen.html#taal-de)
 3. [Bibliotheksverwaltung](bibliotheekbeheer.html) — Daten verbessern, bereinigen
    und zusammenführen, Wartung
+4. [App-Links](app-links.html) — Grim Reader über einen Link öffnen, auch aus
+   ChatGPT oder Claude
 
 Demnächst: Lesen (EPUB, PDF, Comics), Hörbücher und Vorlesen sowie deine
 Bibliothek mit Favoriten und Sammlungen ordnen.
