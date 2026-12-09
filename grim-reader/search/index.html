@@ -11,12 +11,13 @@
        op, of opende een app de link in een eigen browser. Het boek en de
        leespositie zoekt de app zelf op; ze staan nooit in deze link. -->
   <meta name="apple-itunes-app" content="app-id=6782366876, app-argument=https://www.polderpijplijn.nl/grim-reader/search">
-  <!-- De zoekvraag (taal, onderwerp, status, q) gaat mee naar de app-knop en
-       naar de App Store-banner. Alleen deze vier; de rest van de link niet. -->
+  <!-- De zoekvraag (language, subject, status, q) gaat mee naar de app-knop en
+       naar de App Store-banner, met de oude Nederlandse namen taal en onderwerp
+       (GrimmoryReader#555). Alleen deze; de rest van de link niet. -->
   <script>
     (function () {
       var bron = new URLSearchParams(location.search), mee = new URLSearchParams();
-      ["taal", "onderwerp", "status", "q"].forEach(function (naam) {
+      ["language", "subject", "taal", "onderwerp", "status", "q"].forEach(function (naam) {
         var waarde = bron.get(naam);
         if (waarde && waarde.trim()) mee.set(naam, waarde.trim());
       });
