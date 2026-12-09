@@ -114,11 +114,11 @@ Tik op de link om Grim Reader te openen.
 ## Opent de link de app niet?
 {: #problemen-nl}
 
-- iOS leert de links kennen bij het installeren of bijwerken van de app. Werkt een
-  link nog niet, werk de app dan bij of installeer hem opnieuw.
-- Sommige apps openen een link in hun eigen browser. Je komt dan op een pagina van
-  polderpijplijn.nl met de knop **Open in Grim Reader**. Tik daarop.
-- Houd je een link lang ingedrukt, dan kun je kiezen voor **Open in Grim Reader**.
+- Werk Grim Reader bij via de App Store als er een update beschikbaar is.
+- Plak de link in Notities, houd hem ingedrukt en kies **Open in Grim Reader**
+  als die optie verschijnt.
+- Opent de link een webpagina? Tik daar op **Open in Grim Reader**.
+- Verwijder de app niet om dit te testen: dan kunnen lokale appgegevens verloren gaan.
 
 <nav class="chapter-nav" aria-label="Hoofdstukken">
   <a href="bibliotheekbeheer.html">‹ Bibliotheekbeheer</a>
@@ -237,11 +237,11 @@ link to open Grim Reader.
 ## The link doesn't open the app?
 {: #problems-en}
 
-- iOS learns the links when the app is installed or updated. If a link doesn't work
-  yet, update the app or reinstall it.
-- Some apps open links in their own browser. You then land on a polderpijplijn.nl
-  page with an **Open in Grim Reader** button. Tap it.
-- Touch and hold a link to choose **Open in Grim Reader**.
+- Update Grim Reader through the App Store if an update is available.
+- Paste the link into Notes, touch and hold it, and choose **Open in Grim Reader**
+  if that option appears.
+- If the link opens a web page, tap **Open in Grim Reader** on that page.
+- Don't delete the app to test a link. You may lose data stored locally in the app.
 
 <nav class="chapter-nav" aria-label="Chapters">
   <a href="bibliotheekbeheer.html">‹ Library management</a>
@@ -364,11 +364,11 @@ Bücher heraus. Tippe auf den Link, um Grim Reader zu öffnen.
 ## Der Link öffnet die App nicht?
 {: #probleme-de}
 
-- iOS lernt die Links bei der Installation oder Aktualisierung der App kennen.
-  Funktioniert ein Link noch nicht, aktualisiere die App oder installiere sie neu.
-- Manche Apps öffnen Links in ihrem eigenen Browser. Du landest dann auf einer Seite
-  von polderpijplijn.nl mit der Schaltfläche **In Grim Reader öffnen**. Tippe darauf.
-- Halte einen Link gedrückt, um **In Grim Reader öffnen** zu wählen.
+- Aktualisiere Grim Reader über den App Store, falls ein Update verfügbar ist.
+- Füge den Link in Notizen ein, halte ihn gedrückt und wähle **In Grim Reader öffnen**,
+  wenn diese Option angezeigt wird.
+- Öffnet sich eine Webseite? Tippe dort auf **In Grim Reader öffnen**.
+- Lösche die App nicht, um einen Link zu testen. Dabei können lokale App-Daten verloren gehen.
 
 <nav class="chapter-nav" aria-label="Kapitel">
   <a href="bibliotheekbeheer.html">‹ Bibliotheksverwaltung</a>
