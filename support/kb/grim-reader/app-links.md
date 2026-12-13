@@ -43,18 +43,23 @@ Achter de zoeklink zet je een `?` en daarna een of meer opties, gescheiden door
 `&`. Alle opties zijn vrijwillig. Zonder opties opent de zoeklink de boekenlijst
 zonder filters.
 
+De namen van de opties en de statuswaarden zijn Engels, in welke taal je app ook staat.
+
 | Optie | Waarde | Voorbeelden |
 | --- | --- | --- |
 | `q` | Zoekterm op titel en schrijver | `q=Tolkien`, `q=De%20Storm` |
-| `taal` | Taalcode of naam van de taal | `taal=nl`, `taal=en`, `taal=dutch`, `taal=en-GB` |
-| `onderwerp` | Naam van een onderwerp in je bibliotheek | `onderwerp=geschiedenis`, `onderwerp=Science%20Fiction` |
-| `status` | `ongelezen`, `bezig`, `gelezen` of `gestopt` | `status=gelezen` |
+| `language` (taal) | Taalcode of naam van de taal | `language=nl`, `language=en`, `language=dutch`, `language=en-GB` |
+| `subject` (onderwerp) | Naam van een onderwerp in je bibliotheek | `subject=geschiedenis`, `subject=Science%20Fiction` |
+| `status` | `unread` (ongelezen), `reading` (bezig), `read` (gelezen) of `abandoned` (gestopt) | `status=read` |
 
 Goed om te weten:
 
 - **Spaties** schrijf je als `%20` of `+`. Een echte plus schrijf je als `%2B`.
-- **Hoofdletters, accenten en dubbele spaties** tellen bij `onderwerp` niet mee.
-- Bij `status` begrijpt de app ook `nietBegonnen`, `uitgelezen` en `afgebroken`.
+- **Hoofdletters, accenten en dubbele spaties** tellen bij `subject` niet mee.
+- Bij `status` begrijpt de app ook `finished` voor `read`.
+- De Engelse namen werken vanaf versie 5.93. De oudere Nederlandse namen (`taal`,
+  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) blijven werken; staan beide
+  in een link, dan telt de Engelse.
 - **Een onbekende of lege waarde** valt weg zonder foutmelding; de andere filters
   blijven werken. Kent je bibliotheek een onderwerp niet, dan krijg je dus een
   bredere lijst in plaats van een lege.
@@ -71,9 +76,9 @@ Goed om te weten:
 | Verder luisteren | `https://www.polderpijplijn.nl/grim-reader/listen` |
 | Je leesoverzicht | `https://www.polderpijplijn.nl/grim-reader/overview` |
 | Boeken met "De Storm" in titel of schrijver | `https://www.polderpijplijn.nl/grim-reader/search?q=De%20Storm` |
-| Nederlandse boeken die je nog niet las | `https://www.polderpijplijn.nl/grim-reader/search?taal=nl&status=ongelezen` |
-| Geschiedenisboeken die je uitlas | `https://www.polderpijplijn.nl/grim-reader/search?onderwerp=geschiedenis&status=gelezen` |
-| Engelse fantasy van Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?taal=en&onderwerp=fantasy&q=Tolkien` |
+| Nederlandse boeken die je nog niet las | `https://www.polderpijplijn.nl/grim-reader/search?language=nl&status=unread` |
+| Geschiedenisboeken die je uitlas | `https://www.polderpijplijn.nl/grim-reader/search?subject=geschiedenis&status=read` |
+| Engelse fantasy van Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?language=en&subject=fantasy&q=Tolkien` |
 
 ## Leer het aan ChatGPT of Claude
 {: #ai-nl}
@@ -85,12 +90,13 @@ heb ik nog niet gelezen?" en krijg je een link die Grim Reader op die lijst open
 
 `https://www.polderpijplijn.nl/support/kb/grim-reader/app-links.html`
 
-en vraag: "Lees deze pagina en geef me voortaan Grim Reader-links als ik naar mijn boeken
-vraag." Dat werkt als je AI webpagina's kan lezen (zoeken op het web staat aan). Kan hij
-dat niet, plak dan de opdracht hieronder.
+en vraag: "Lees deze pagina en onthoud hem. Geef me voortaan de passende Grim Reader-link
+als ik naar mijn boeken vraag." Dat werkt als je AI webpagina's kan lezen (zoeken op het
+web staat aan). Kan hij dat niet, plak dan de opdracht hieronder.
 
-**Altijd onthouden.** Een geplakte pagina geldt alleen voor dat ene gesprek. Wil je dat je
-AI het blijvend weet, zet de opdracht hieronder dan in de vaste instructies: in ChatGPT bij
+**Onthouden.** Staat het geheugen van je AI aan, dan bewaart hij wat je hem vraagt te
+onthouden ook voor volgende gesprekken. Dat geheugen is een korte samenvatting, dus het
+betrouwbaarst is de opdracht hieronder in de vaste instructies te zetten: in ChatGPT bij
 **Instellingen › Personalisatie › Aangepaste instructies**, in Claude in de instructies van
 een project of bij **Instellingen › Profiel**.
 
@@ -101,10 +107,10 @@ me dan een link die de app op de juiste plek opent:
 - Verder luisteren: https://www.polderpijplijn.nl/grim-reader/listen
 - Leesoverzicht: https://www.polderpijplijn.nl/grim-reader/overview
 - Zoeken: https://www.polderpijplijn.nl/grim-reader/search met deze
-  optionele opties: q (titel of schrijver), taal (bv. nl, en),
-  onderwerp (bv. geschiedenis), status (ongelezen, bezig, gelezen,
-  gestopt). Spaties als %20.
-  Voorbeeld: .../grim-reader/search?taal=nl&status=ongelezen
+  optionele opties: q (titel of schrijver), language (bv. nl, en),
+  subject (bv. geschiedenis), status (unread, reading, read,
+  abandoned). Spaties als %20.
+  Voorbeeld: .../grim-reader/search?language=nl&status=unread
 Je ziet mijn bibliotheek niet; maak alleen de link.
 ```
 
@@ -162,21 +168,23 @@ After the search link, add a `?` followed by one or more options, separated by `
 All options are optional. Without options the search link opens the book list
 without filters.
 
-The option names and status values are Dutch, whatever language your app is in.
+The option names and status values are English, whatever language your app is in.
 
 | Option | Value | Examples |
 | --- | --- | --- |
 | `q` | Search term for title and author | `q=Tolkien`, `q=The%20Storm` |
-| `taal` (language) | Language code or language name | `taal=en`, `taal=nl`, `taal=english`, `taal=en-GB` |
-| `onderwerp` (subject) | Name of a subject in your library | `onderwerp=history`, `onderwerp=Science%20Fiction` |
-| `status` | `ongelezen` (unread), `bezig` (reading), `gelezen` (read) or `gestopt` (stopped) | `status=gelezen` |
+| `language` | Language code or language name | `language=en`, `language=nl`, `language=english`, `language=en-GB` |
+| `subject` | Name of a subject in your library | `subject=history`, `subject=Science%20Fiction` |
+| `status` | `unread`, `reading`, `read` or `abandoned` | `status=read` |
 
 Good to know:
 
 - Write **spaces** as `%20` or `+`. Write a real plus as `%2B`.
-- **Capitals, accents and double spaces** don't count for `onderwerp`.
-- For `status` the app also understands `nietBegonnen`, `uitgelezen` and
-  `afgebroken`.
+- **Capitals, accents and double spaces** don't count for `subject`.
+- For `status` the app also understands `finished` for `read`.
+- The English names work from version 5.93. The older Dutch names (`taal`,
+  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) keep working; if a link has
+  both, the English one counts.
 - **An unknown or empty value** is dropped without an error; the other filters keep
   working. If your library doesn't know a subject, you get a broader list rather
   than an empty one.
@@ -193,9 +201,9 @@ Good to know:
 | Continue listening | `https://www.polderpijplijn.nl/grim-reader/listen` |
 | Your reading overview | `https://www.polderpijplijn.nl/grim-reader/overview` |
 | Books with "The Storm" in title or author | `https://www.polderpijplijn.nl/grim-reader/search?q=The%20Storm` |
-| English books you haven't read yet | `https://www.polderpijplijn.nl/grim-reader/search?taal=en&status=ongelezen` |
-| History books you finished | `https://www.polderpijplijn.nl/grim-reader/search?onderwerp=history&status=gelezen` |
-| English fantasy by Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?taal=en&onderwerp=fantasy&q=Tolkien` |
+| English books you haven't read yet | `https://www.polderpijplijn.nl/grim-reader/search?language=en&status=unread` |
+| History books you finished | `https://www.polderpijplijn.nl/grim-reader/search?subject=history&status=read` |
+| English fantasy by Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?language=en&subject=fantasy&q=Tolkien` |
 
 ## Teach it to ChatGPT or Claude
 {: #ai-en}
@@ -207,13 +215,14 @@ read yet?" and you get a link that opens Grim Reader on that list.
 
 `https://www.polderpijplijn.nl/support/kb/grim-reader/app-links.html`
 
-and ask: "Read this page and give me Grim Reader links whenever I ask about my books."
-That works if your AI can read web pages (web search is on). If it can't, paste the
-instructions below instead.
+and ask: "Read this page and remember it. Whenever I ask about my books, give me the
+matching Grim Reader link." That works if your AI can read web pages (web search is on).
+If it can't, paste the instructions below instead.
 
-**Remember it for good.** A pasted page only counts for that one conversation. To make
-your AI remember it, put the instructions below in its standing instructions: in ChatGPT
-under **Settings › Personalization › Custom instructions**, in Claude in a project's
+**Remembering it.** If your AI's memory is on, it keeps what you ask it to remember for
+later conversations too. That memory is a short summary, so the most reliable way is to
+put the instructions below in its standing instructions: in ChatGPT under
+**Settings › Personalization › Custom instructions**, in Claude in a project's
 instructions or under **Settings › Profile**.
 
 ```
@@ -223,11 +232,10 @@ a link that opens the app in the right place:
 - Continue listening: https://www.polderpijplijn.nl/grim-reader/listen
 - Reading overview: https://www.polderpijplijn.nl/grim-reader/overview
 - Search: https://www.polderpijplijn.nl/grim-reader/search with these
-  optional options (names are Dutch): q (title or author), taal
-  (language, e.g. en, nl), onderwerp (subject, e.g. history), status
-  (ongelezen = unread, bezig = reading, gelezen = read, gestopt =
-  stopped). Spaces as %20.
-  Example: .../grim-reader/search?taal=en&status=ongelezen
+  optional options: q (title or author), language (e.g. en, nl),
+  subject (e.g. history), status (unread, reading, read, abandoned).
+  Spaces as %20.
+  Example: .../grim-reader/search?language=en&status=unread
 You can't see my library; just make the link.
 ```
 
@@ -286,23 +294,26 @@ Hänge an den Suchlink ein `?` und danach eine oder mehrere Optionen an, getrenn
 durch `&`. Alle Optionen sind freiwillig. Ohne Optionen öffnet der Suchlink die
 Bücherliste ohne Filter.
 
-Die Namen der Optionen und die Statuswerte sind niederländisch, egal in welcher
+Die Namen der Optionen und die Statuswerte sind englisch, egal in welcher
 Sprache deine App läuft.
 
 | Option | Wert | Beispiele |
 | --- | --- | --- |
 | `q` | Suchbegriff für Titel und Autor | `q=Kafka`, `q=Der%20Sturm` |
-| `taal` (Sprache) | Sprachcode oder Name der Sprache | `taal=de`, `taal=en`, `taal=german`, `taal=de-AT` |
-| `onderwerp` (Thema) | Name eines Themas in deiner Bibliothek | `onderwerp=Geschichte`, `onderwerp=Science%20Fiction` |
-| `status` | `ongelezen` (ungelesen), `bezig` (am Lesen), `gelezen` (gelesen) oder `gestopt` (abgebrochen) | `status=gelezen` |
+| `language` (Sprache) | Sprachcode oder Name der Sprache | `language=de`, `language=en`, `language=german`, `language=de-AT` |
+| `subject` (Thema) | Name eines Themas in deiner Bibliothek | `subject=Geschichte`, `subject=Science%20Fiction` |
+| `status` | `unread` (ungelesen), `reading` (am Lesen), `read` (gelesen) oder `abandoned` (abgebrochen) | `status=read` |
 
 Gut zu wissen:
 
 - **Leerzeichen** schreibst du als `%20` oder `+`. Ein echtes Plus schreibst du als
   `%2B`.
 - **Groß- und Kleinschreibung, Akzente und doppelte Leerzeichen** zählen bei
-  `onderwerp` nicht.
-- Bei `status` versteht die App auch `nietBegonnen`, `uitgelezen` und `afgebroken`.
+  `subject` nicht.
+- Bei `status` versteht die App auch `finished` für `read`.
+- Die englischen Namen funktionieren ab Version 5.93. Die älteren niederländischen
+  Namen (`taal`, `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) funktionieren
+  weiter; stehen beide in einem Link, zählt der englische.
 - **Ein unbekannter oder leerer Wert** fällt ohne Fehlermeldung weg; die anderen
   Filter funktionieren weiter. Kennt deine Bibliothek ein Thema nicht, bekommst du
   also eine breitere statt einer leeren Liste.
@@ -319,9 +330,9 @@ Gut zu wissen:
 | Weiterhören | `https://www.polderpijplijn.nl/grim-reader/listen` |
 | Deine Leseübersicht | `https://www.polderpijplijn.nl/grim-reader/overview` |
 | Bücher mit „Der Sturm“ in Titel oder Autor | `https://www.polderpijplijn.nl/grim-reader/search?q=Der%20Sturm` |
-| Deutsche Bücher, die du noch nicht gelesen hast | `https://www.polderpijplijn.nl/grim-reader/search?taal=de&status=ongelezen` |
-| Geschichtsbücher, die du ausgelesen hast | `https://www.polderpijplijn.nl/grim-reader/search?onderwerp=Geschichte&status=gelezen` |
-| Englische Fantasy von Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?taal=en&onderwerp=fantasy&q=Tolkien` |
+| Deutsche Bücher, die du noch nicht gelesen hast | `https://www.polderpijplijn.nl/grim-reader/search?language=de&status=unread` |
+| Geschichtsbücher, die du ausgelesen hast | `https://www.polderpijplijn.nl/grim-reader/search?subject=Geschichte&status=read` |
+| Englische Fantasy von Tolkien | `https://www.polderpijplijn.nl/grim-reader/search?language=en&subject=fantasy&q=Tolkien` |
 
 ## ChatGPT oder Claude beibringen
 {: #ki-de}
@@ -334,12 +345,13 @@ Liste öffnet.
 
 `https://www.polderpijplijn.nl/support/kb/grim-reader/app-links.html`
 
-und bitte: „Lies diese Seite und gib mir ab jetzt Grim-Reader-Links, wenn ich nach meinen
-Büchern frage.“ Das klappt, wenn deine KI Webseiten lesen kann (Websuche ist an). Kann
-sie das nicht, füge stattdessen die Anweisung unten ein.
+und bitte: „Lies diese Seite und merke sie dir. Gib mir ab jetzt den passenden
+Grim-Reader-Link, wenn ich nach meinen Büchern frage.“ Das klappt, wenn deine KI Webseiten
+lesen kann (Websuche ist an). Kann sie das nicht, füge stattdessen die Anweisung unten ein.
 
-**Dauerhaft merken.** Eine eingefügte Seite gilt nur für dieses eine Gespräch. Soll deine
-KI es sich dauerhaft merken, setze die Anweisung unten in ihre festen Anweisungen: in
+**Merken.** Ist das Gedächtnis deiner KI an, behält sie, was sie sich merken soll, auch
+für spätere Gespräche. Dieses Gedächtnis ist eine kurze Zusammenfassung; am
+zuverlässigsten ist es, die Anweisung unten in ihre festen Anweisungen zu setzen: in
 ChatGPT unter **Einstellungen › Personalisierung › Individuelle Hinweise**, in Claude in
 den Anweisungen eines Projekts oder unter **Einstellungen › Profil**.
 
@@ -350,11 +362,10 @@ gib mir einen Link, der die App an der richtigen Stelle öffnet:
 - Weiterhören: https://www.polderpijplijn.nl/grim-reader/listen
 - Leseübersicht: https://www.polderpijplijn.nl/grim-reader/overview
 - Suchen: https://www.polderpijplijn.nl/grim-reader/search mit diesen
-  freiwilligen Optionen (Namen sind niederländisch): q (Titel oder
-  Autor), taal (Sprache, z. B. de, en), onderwerp (Thema, z. B.
-  Geschichte), status (ongelezen = ungelesen, bezig = am Lesen,
-  gelezen = gelesen, gestopt = abgebrochen). Leerzeichen als %20.
-  Beispiel: .../grim-reader/search?taal=de&status=ongelezen
+  freiwilligen Optionen: q (Titel oder Autor), language (Sprache,
+  z. B. de, en), subject (Thema, z. B. Geschichte), status (unread,
+  reading, read, abandoned). Leerzeichen als %20.
+  Beispiel: .../grim-reader/search?language=de&status=unread
 Du siehst meine Bibliothek nicht; erstelle nur den Link.
 ```
 
