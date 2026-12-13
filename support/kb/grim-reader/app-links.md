@@ -58,8 +58,9 @@ Goed om te weten:
 - **Hoofdletters, accenten en dubbele spaties** tellen bij `subject` niet mee.
 - Bij `status` begrijpt de app ook `finished` voor `read`.
 - De Engelse namen werken vanaf versie 5.93. De oudere Nederlandse namen (`taal`,
-  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) blijven werken; staan beide
-  in een link, dan telt de Engelse.
+  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) blijven werken. Staan
+  `language` en `taal` (of `subject` en `onderwerp`) allebei in een link, dan telt de
+  Engelse.
 - **Een onbekende of lege waarde** valt weg zonder foutmelding; de andere filters
   blijven werken. Kent je bibliotheek een onderwerp niet, dan krijg je dus een
   bredere lijst in plaats van een lege.
@@ -183,8 +184,8 @@ Good to know:
 - **Capitals, accents and double spaces** don't count for `subject`.
 - For `status` the app also understands `finished` for `read`.
 - The English names work from version 5.93. The older Dutch names (`taal`,
-  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) keep working; if a link has
-  both, the English one counts.
+  `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) keep working. If a link has
+  both `language` and `taal` (or `subject` and `onderwerp`), the English one counts.
 - **An unknown or empty value** is dropped without an error; the other filters keep
   working. If your library doesn't know a subject, you get a broader list rather
   than an empty one.
@@ -313,7 +314,8 @@ Gut zu wissen:
 - Bei `status` versteht die App auch `finished` für `read`.
 - Die englischen Namen funktionieren ab Version 5.93. Die älteren niederländischen
   Namen (`taal`, `onderwerp`, `ongelezen`, `bezig`, `gelezen`, `gestopt`) funktionieren
-  weiter; stehen beide in einem Link, zählt der englische.
+  weiter. Stehen `language` und `taal` (oder `subject` und `onderwerp`) beide in einem
+  Link, zählt der englische.
 - **Ein unbekannter oder leerer Wert** fällt ohne Fehlermeldung weg; die anderen
   Filter funktionieren weiter. Kennt deine Bibliothek ein Thema nicht, bekommst du
   also eine breitere statt einer leeren Liste.
