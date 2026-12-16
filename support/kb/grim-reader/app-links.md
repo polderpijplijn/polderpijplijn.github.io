@@ -130,6 +130,7 @@ Tik op de link om Grim Reader te openen.
 <nav class="chapter-nav" aria-label="Hoofdstukken">
   <a href="bibliotheekbeheer.html">‹ Bibliotheekbeheer</a>
   <a href="index.html">Inhoud</a>
+  <a href="siri-en-opdrachten.html">Siri en Opdrachten ›</a>
 </nav>
 
 </div>
@@ -255,6 +256,7 @@ link to open Grim Reader.
 <nav class="chapter-nav" aria-label="Chapters">
   <a href="bibliotheekbeheer.html">‹ Library management</a>
   <a href="index.html">Contents</a>
+  <a href="siri-en-opdrachten.html">Siri and Shortcuts ›</a>
 </nav>
 
 </div>
@@ -386,6 +388,7 @@ Bücher heraus. Tippe auf den Link, um Grim Reader zu öffnen.
 <nav class="chapter-nav" aria-label="Kapitel">
   <a href="bibliotheekbeheer.html">‹ Bibliotheksverwaltung</a>
   <a href="index.html">Inhalt</a>
+  <a href="siri-en-opdrachten.html">Siri und Kurzbefehle ›</a>
 </nav>
 
 </div>

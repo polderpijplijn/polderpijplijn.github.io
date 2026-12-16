@@ -13,7 +13,7 @@ Grim Reader is een leesapp voor je eigen boekenverzameling op iPhone en iPad. Je
 haalt boeken uit een bron die jij zelf beheert en leest ze daarna offline. De app
 bevat geen winkel, geen advertenties en geen account bij een derde partij.
 
-Deze handleiding volgt versie 5.87 van de app. Tik op een hoofdstuk om het te
+Deze handleiding volgt versie 5.97 van de app. Tik op een hoofdstuk om het te
 openen.
 
 ## Inhoud
@@ -33,6 +33,8 @@ openen.
    samenvoegen, onderhoud
 4. [App-links](app-links.html) — Grim Reader openen vanuit een link, ook vanuit
    ChatGPT of Claude
+5. [Siri en Opdrachten](siri-en-opdrachten.html) — Siri vragen om verder te lezen,
+   en opdrachten die vertellen wat je leest of je volgende boek kiezen
 
 Binnenkort: lezen (EPUB, PDF, strips), luisterboeken en voorlezen, en je
 bibliotheek ordenen met favorieten en collecties.
@@ -47,7 +49,7 @@ Grim Reader is a reading app for your own book collection on iPhone and iPad. Yo
 get books from a source you manage yourself, then read them offline. The app has
 no store, no ads and no third-party account.
 
-This guide follows version 5.87 of the app. Tap a chapter to open it.
+This guide follows version 5.97 of the app. Tap a chapter to open it.
 
 ## Contents
 
@@ -66,6 +68,8 @@ This guide follows version 5.87 of the app. Tap a chapter to open it.
    merging, maintenance
 4. [App links](app-links.html) — open Grim Reader from a link, including from
    ChatGPT or Claude
+5. [Siri and Shortcuts](siri-en-opdrachten.html) — ask Siri to continue your book,
+   and shortcuts that tell you what you're reading or pick your next book
 
 Coming soon: reading (EPUB, PDF, comics), audiobooks and read-aloud, and
 organizing your library with favorites and collections.
@@ -81,7 +85,7 @@ Du holst Bücher aus einer Quelle, die du selbst verwaltest, und liest sie danac
 offline. Die App hat keinen Shop, keine Werbung und kein Konto bei einem
 Drittanbieter.
 
-Diese Anleitung folgt Version 5.87 der App. Tippe auf ein Kapitel, um es zu öffnen.
+Diese Anleitung folgt Version 5.97 der App. Tippe auf ein Kapitel, um es zu öffnen.
 
 ## Inhalt
 
@@ -100,6 +104,8 @@ Diese Anleitung folgt Version 5.87 der App. Tippe auf ein Kapitel, um es zu öff
    und zusammenführen, Wartung
 4. [App-Links](app-links.html) — Grim Reader über einen Link öffnen, auch aus
    ChatGPT oder Claude
+5. [Siri und Kurzbefehle](siri-en-opdrachten.html) — Siri bitten, weiterzulesen, und
+   Kurzbefehle, die sagen, was du liest, oder dein nächstes Buch wählen
 
 Demnächst: Lesen (EPUB, PDF, Comics), Hörbücher und Vorlesen sowie deine
 Bibliothek mit Favoriten und Sammlungen ordnen.
