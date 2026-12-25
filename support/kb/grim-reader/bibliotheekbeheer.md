@@ -54,7 +54,7 @@ je eerst moet doen, bijvoorbeeld een WebDAV-server toevoegen.
 | Schrijvers samenvoegen | ja | ja |
 | Uitgevers samenvoegen | ja | – |
 | Series samenvoegen | – | ja |
-| Auteurs zonder boeken opruimen | – | ja |
+| Schrijvers zonder boeken opruimen | – | ja |
 | Taalcodes standaardiseren | ja | ja |
 | Onderwerpen beheren | ja | – |
 | Boeken controleren | alleen met WebDAV | – |
@@ -92,8 +92,8 @@ wat er gevonden is; alleen wat je goedkeurt wordt opgeslagen.
 3. **Landen aanvullen**: geeft schrijvers zonder land er een op basis van hun
    nationaliteit.
 
-**Grimmory-server**: **Auteur-metadata aanvullen** zoekt voor schrijvers zonder foto
-een portret en tekst op Wikipedia. Na **Scannen** kies je welke je bijwerkt
+**Grimmory-server**: **Metadata van schrijvers aanvullen** zoekt voor schrijvers zonder
+foto een portret en tekst op Wikipedia. Na **Scannen** kies je welke je bijwerkt
 (**Alles** of **Niets** als snelkeuze) en tik je op **Bijwerken**. Een bestaande
 beschrijving wordt dan vervangen; controleer dus of de juiste persoon gevonden is.
 
@@ -117,7 +117,7 @@ mee.
    gemaakt.
 
 **Grimmory-server**: kies een bibliotheek en bij **Wat telt als duplicaat** een van
-twee manieren. **Titel en auteur** vindt hetzelfde boek, ook in verschillende
+twee manieren. **Titel en schrijver** vindt hetzelfde boek, ook in verschillende
 formaten; **Bestandsnaam** vindt identieke bestanden. Tik op **Zoek duplicaten**,
 selecteer wat weg mag en tik op **Boeken verwijderen**. Dat verwijdert de boeken én
 hun bestanden op de server.
@@ -152,7 +152,7 @@ Selecteer de series die bij elkaar horen, tik bij de goede naam op **Kies als
 doelnaam** en tik op **Series samenvoegen**. De boeken krijgen dan allemaal die
 serienaam.
 
-### Auteurs zonder boeken opruimen
+### Schrijvers zonder boeken opruimen
 
 Alleen voor een Grimmory-server. De app zoekt eerst schrijvers die aan geen enkel
 boek meer gekoppeld zijn en toont het aantal. Het verwijderen bevestig je daarna

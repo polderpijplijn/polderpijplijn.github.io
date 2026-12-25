@@ -27,7 +27,7 @@ ernaartoe te gaan.
 | --- | --- |
 | Boeken | EPUB, PDF |
 | Strips | CBZ, CBR (wordt bij het binnenhalen eenmalig omgezet naar CBZ); CB7 alleen via een Grimmory-server |
-| Audioboeken | MP3, M4B, M4A, AAC |
+| Luisterboeken | MP3, M4B, M4A, AAC |
 
 ## De bronnen in het kort
 {: #bronnen-nl}
@@ -126,6 +126,32 @@ staan daar al ingevuld.
 Een gedownload boek blijft offline leesbaar. Je voortgang gaat terug naar de server
 zodra die bereikbaar is. Met **Download verwijderen** haal je alleen de kopie van je
 toestel; het boek blijft op de server.
+
+### Een strip offline lezen
+{: #strip-offline-nl}
+
+Een strip van je Grimmory-server lees je direct met **Lezen**; de pagina's komen dan
+van de server. Wil je hem ook zonder verbinding lezen, tik dan op het boekscherm op
+**Downloaden** onder die knop. Dat kan bij CBZ- en CBR-strips.
+
+- Een CBR zet de app bij het downloaden eenmalig om naar CBZ. Een CBR die je al eerder
+  had gedownload, zet de app om als je hem opent; je ziet dan **Strip voorbereiden…**.
+- Je leespositie blijft gelijk met de server, ook als je offline verder leest. De app
+  werkt de positie bij zodra de server weer bereikbaar is.
+- Een CB7-strip kun je niet downloaden. Die lees je alleen met verbinding.
+
+### Boeken van de server verwijderen
+{: #server-verwijderen-nl}
+
+Dit kan alleen als je beheerder bent op de Grimmory-server.
+
+1. Open een boekenlijst, bijvoorbeeld een serie, en tik op **Selecteer**.
+2. Kies de boeken en tik op **Verwijder Grimmory-boeken**. Tussen haakjes staat om
+   hoeveel boeken het gaat.
+3. Bevestig. De boeken en hun bestanden verdwijnen definitief van de server.
+
+Staan er in de lijst ook boeken van WebDAV, dan hebben die een eigen knop: **Verwijder
+WebDAV-boeken**. Elke knop telt en verwijdert alleen de boeken van die bron.
 
 ### Wisselen van server
 
@@ -239,6 +265,10 @@ Open **Bronnen** (iPad: zijbalk; iPhone: **Meer**) en tik op je server onder
 Staat er op de server een bestand `.grimreader/books.yaml`, dan is de bibliotheek in
 één keer binnen in plaats van map voor map.
 
+Mag je account ergens niet in een map, dan slaat de app die map over en leest de rest
+gewoon in. De app ruimt dan geen boeken op die van de server verdwenen zijn, want hij
+kan niet zeker weten of ze in de overgeslagen map staan.
+
 ### Een boek downloaden
 
 1. Tik op een boek in de lijst of in een map.
@@ -295,6 +325,7 @@ Begin bij WebDAV altijd met **Verbinding testen**.
 | **De beveiligde verbinding kwam niet tot stand.** | Het certificaat van de server klopt niet of is verlopen. Herstel het op de server, of gebruik thuis een `http://`-adres. |
 | De WebDAV-server meldt **alleen-lezen** | Wijs de map met je boeken aan, niet de hoofdmap van de NAS. Die is vaak niet schrijfbaar. |
 | **Geen boeken gevonden** na doorzoeken | Klopt de map in het adres? Tik op **Vernieuwen** om opnieuw te zoeken. |
+| **Niet opgeruimd: … mappen konden niet gelezen worden.** | Je account mag niet in die mappen, of ze gaven een fout. Geef het account op de server leesrechten en doorzoek opnieuw. Hoort de map afgeschermd te zijn, dan kun je de melding negeren. |
 | Een OPDS-catalogus wordt niet gevonden | Vul het volledige feedadres in, bijvoorbeeld het adres dat eindigt op `/opds`. |
 | Een boek staat er wel, maar opent niet | Kijk of het formaat bij [Welke formaten de app leest](#formaten-nl) staat. CB7 lukt alleen via een Grimmory-server; een CBR met wachtwoord niet. |
 | Serverboeken verdwijnen onderweg uit de lijst | Dat is bewust: is de server onbereikbaar, dan toont de app alleen wat op je toestel staat. Ze komen terug zodra de server antwoordt. |
@@ -427,6 +458,32 @@ A downloaded book stays readable offline. Your progress is sent back to the serv
 as soon as it can be reached. **Remove download** only removes the copy on your
 device; the book stays on the server.
 
+### Reading a comic offline
+{: #strip-offline-en}
+
+Tap **Read** to read a comic from your Grimmory server right away; the pages then come
+from the server. To read it without a connection as well, tap **Download** below that
+button on the book screen. This works for CBZ and CBR comics.
+
+- The app converts a CBR to CBZ once, while downloading. A CBR you downloaded earlier is
+  converted when you open it; you then see **Preparing comic…**.
+- Your reading position stays in sync with the server, even if you continue offline. The
+  app updates the position as soon as the server can be reached again.
+- You cannot download a CB7 comic. You can only read it with a connection.
+
+### Deleting books from the server
+{: #server-verwijderen-en}
+
+You can only do this if you are an administrator on the Grimmory server.
+
+1. Open a book list, such as a series, and tap **Select**.
+2. Choose the books and tap **Delete Grimmory books**. The number of books is shown in
+   brackets.
+3. Confirm. The books and their files are permanently deleted from the server.
+
+If the list also contains books from WebDAV, those have their own button: **Delete
+WebDAV books**. Each button only counts and deletes the books from that source.
+
 ### Switching servers
 
 To connect to another Grimmory server, log out first. When you connect to a new
@@ -540,6 +597,10 @@ Open **Sources** (iPad: sidebar; iPhone: **More**) and tap your server under
 If the server has a `.grimreader/books.yaml` file, the whole library comes in at
 once instead of folder by folder.
 
+If your account has no access to a folder, the app skips that folder and reads in the
+rest. It then does not clean up books that are gone from the server, because it cannot
+be sure whether they are in the skipped folder.
+
 ### Downloading a book
 
 1. Tap a book in the list or in a folder.
@@ -593,6 +654,7 @@ With WebDAV, always start with **Test connection**.
 | **The secure connection could not be established.** | The server's certificate is wrong or has expired. Fix it on the server, or use an `http://` address at home. |
 | The WebDAV server shows **Read-only** | Point to the folder with your books, not the root of the NAS. The root is often not writable. |
 | **No books found** after scanning | Is the folder in the address right? Tap **Refresh** to search again. |
+| **Not cleaned up: … folders could not be read.** | Your account has no access to those folders, or they returned an error. Give the account read access on the server and scan again. If the folder is meant to be off limits, you can ignore the message. |
 | An OPDS catalog is not found | Enter the full feed address, for example the one ending in `/opds`. |
 | A book is listed but does not open | Check that its format is listed under [Which formats the app reads](#formaten-en). CB7 only works through a Grimmory server; a CBR with a password does not work. |
 | Server books disappear from the list when you are out | That is on purpose: when the server cannot be reached, the app only shows what is on your device. They come back as soon as the server answers. |
@@ -729,6 +791,32 @@ Ein geladenes Buch bleibt offline lesbar. Dein Fortschritt geht an den Server
 zurück, sobald er erreichbar ist. **Download entfernen** löscht nur die Kopie auf
 deinem Gerät; das Buch bleibt auf dem Server.
 
+### Einen Comic offline lesen
+{: #strip-offline-de}
+
+Einen Comic von deinem Grimmory-Server liest du direkt mit **Lesen**; die Seiten kommen
+dann vom Server. Willst du ihn auch ohne Verbindung lesen, tippe auf dem Buchbildschirm
+unter dieser Taste auf **Laden**. Das geht bei CBZ- und CBR-Comics.
+
+- Einen CBR wandelt die App beim Laden einmalig in CBZ um. Einen CBR, den du schon früher
+  geladen hast, wandelt sie beim Öffnen um; du siehst dann **Comic wird vorbereitet…**.
+- Deine Leseposition bleibt mit dem Server synchron, auch wenn du offline weiterliest.
+  Die App aktualisiert die Position, sobald der Server wieder erreichbar ist.
+- Einen CB7-Comic kannst du nicht laden. Den liest du nur mit Verbindung.
+
+### Bücher vom Server löschen
+{: #server-verwijderen-de}
+
+Das geht nur, wenn du auf dem Grimmory-Server Administrator bist.
+
+1. Öffne eine Bücherliste, zum Beispiel eine Reihe, und tippe auf **Auswählen**.
+2. Wähle die Bücher aus und tippe auf **Grimmory-Bücher löschen**. In Klammern steht, um
+   wie viele Bücher es geht.
+3. Bestätige. Die Bücher und ihre Dateien werden endgültig vom Server gelöscht.
+
+Enthält die Liste auch Bücher von WebDAV, haben diese eine eigene Taste: **WebDAV-Bücher
+löschen**. Jede Taste zählt und löscht nur die Bücher dieser Quelle.
+
 ### Server wechseln
 
 Um dich mit einem anderen Grimmory-Server zu verbinden, meldest du dich zuerst ab.
@@ -846,6 +934,10 @@ auf deinen Server. Du hast dann zwei Möglichkeiten:
 Liegt auf dem Server eine Datei `.grimreader/books.yaml`, ist die Bibliothek auf
 einmal da statt Ordner für Ordner.
 
+Hat dein Account auf einen Ordner keinen Zugriff, überspringt die App ihn und liest den
+Rest ein. Bücher, die vom Server verschwunden sind, räumt sie dann nicht auf, denn sie
+kann nicht sicher wissen, ob sie im übersprungenen Ordner liegen.
+
 ### Ein Buch laden
 
 1. Tippe auf ein Buch in der Liste oder in einem Ordner.
@@ -902,6 +994,7 @@ Anmeldedaten. Beginne bei WebDAV immer mit **Verbindung testen**.
 | **Die sichere Verbindung kam nicht zustande.** | Das Zertifikat des Servers stimmt nicht oder ist abgelaufen. Behebe das auf dem Server, oder verwende zu Hause eine `http://`-Adresse. |
 | Der WebDAV-Server zeigt **Schreibgeschützt** | Gib den Ordner mit deinen Büchern an, nicht den Hauptordner des NAS. Der ist oft nicht beschreibbar. |
 | **Keine Bücher gefunden** nach dem Durchsuchen | Stimmt der Ordner in der Adresse? Tippe auf **Aktualisieren**, um erneut zu suchen. |
+| **Nicht aufgeräumt: … Ordner konnten nicht gelesen werden.** | Dein Account hat auf diese Ordner keinen Zugriff, oder sie gaben einen Fehler zurück. Gib dem Account auf dem Server Leserechte und durchsuche erneut. Soll der Ordner gesperrt bleiben, kannst du die Meldung ignorieren. |
 | Ein OPDS-Katalog wird nicht gefunden | Gib die vollständige Feed-Adresse ein, zum Beispiel die, die auf `/opds` endet. |
 | Ein Buch steht da, öffnet sich aber nicht | Prüfe, ob sein Format unter [Welche Formate die App liest](#formaten-de) steht. CB7 geht nur über einen Grimmory-Server; ein CBR mit Passwort gar nicht. |
 | Serverbücher verschwinden unterwegs aus der Liste | Das ist Absicht: Ist der Server nicht erreichbar, zeigt die App nur, was auf deinem Gerät liegt. Sie kommen zurück, sobald der Server antwortet. |

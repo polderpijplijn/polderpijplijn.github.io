@@ -49,7 +49,7 @@ EPUB-boeken. De app heeft twee ingebouwde sjablonen: **Klassiek** en **Modern**.
 
 - **Lees-sjabloon**: kies welk sjabloon je gebruikt. Deze regel verschijnt zodra er
   meer dan één sjabloon is.
-- **Template importeren**: voeg een eigen sjabloon toe als `.grimtemplate`- of
+- **Sjabloon importeren**: voeg een eigen sjabloon toe als `.grimtemplate`- of
   `.zip`-bestand. Gaat het mis, dan meldt de app de reden in een **Importfout**.
 
 ## Bestanden en metadata
