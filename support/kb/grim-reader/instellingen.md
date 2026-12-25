@@ -44,13 +44,40 @@ wisselt de app mee met de licht- of donkerstand van iOS.
 tot 10. Zo blijven losse boeken met een serienaam uit het overzicht Series. Stel het
 aantal in met de plus- en minknop naast **Vanaf … boeken**.
 
-**Sjablonen.** Een sjabloon bepaalt kleuren, lettertypen en achtergronden van
-EPUB-boeken. De app heeft twee ingebouwde sjablonen: **Klassiek** en **Modern**.
+**Sjablonen.** Een sjabloon verandert het uiterlijk van de app: de kleuren, de
+achtergrond en de vorm van de kaarten op Start. Het kan ook het lettertype voor
+EPUB-boeken kiezen. De app heeft twee ingebouwde sjablonen: **Klassiek** en **Modern**.
 
 - **Lees-sjabloon**: kies welk sjabloon je gebruikt. Deze regel verschijnt zodra er
   meer dan één sjabloon is.
 - **Sjabloon importeren**: voeg een eigen sjabloon toe als `.grimtemplate`- of
   `.zip`-bestand. Gaat het mis, dan meldt de app de reden in een **Importfout**.
+
+### Zelf een sjabloon maken
+{: #sjabloon-maken-nl}
+
+Een sjabloon is een zip-bestand met daarin `template.json` en eventueel afbeeldingen.
+Je maakt het het makkelijkst op een computer.
+
+1. Download het [voorbeeld](https://github.com/polderpijplijn/polderpijplijn-support/blob/main/templates/example.json) en noem het `template.json`.
+2. Open het in een teksteditor. Vul bij `id` een eigen naam in met alleen kleine
+   letters, cijfers en koppeltekens. Pas daarna `name`, `description`, `author` en de
+   kleuren aan.
+3. Wil je een achtergrondfoto? Zet die naast `template.json` en vul de bestandsnaam in
+   bij `image_background`.
+4. Maak van `template.json` en de afbeeldingen samen één zip-bestand.
+5. Zet het zip-bestand op je iPhone of iPad, bijvoorbeeld met AirDrop of iCloud Drive,
+   en kies **Sjabloon importeren**. De app gebruikt het sjabloon meteen.
+
+Wat elk veld doet, staat in de [volledige uitleg op GitHub](https://github.com/polderpijplijn/polderpijplijn-support/tree/main/templates) (Engels).
+
+Goed om te weten:
+
+- Een sjabloon heeft één set kleuren voor licht en donker. Bekijk het dus in beide
+  standen.
+- Een eigen sjabloon gebruikt de indeling van **Klassiek**.
+- Importeer je een sjabloon met dezelfde `id`, dan vervangt het de vorige versie.
+- Verwijderen doe je bij **Lees-sjabloon**: veeg het sjabloon naar links.
 
 ## Bestanden en metadata
 {: #bestanden-nl}
@@ -282,13 +309,38 @@ app switches along with the light or dark mode of iOS.
 10. This keeps single books that happen to have a series name out of the Series
 overview. Set the number with the plus and minus buttons next to **From … books**.
 
-**Templates.** A template sets the colors, fonts and backgrounds of EPUB books. The
-app has two built-in templates: **Classic** and **Modern**.
+**Templates.** A template changes the look of the app: the colors, the background and
+the shape of the panels on Start. It can also choose the font for EPUB books. The app has two built-in templates: **Classic** and **Modern**.
 
 - **Reading template**: choose which template you use. This row appears as soon as
   there is more than one template.
 - **Import template**: add your own template as a `.grimtemplate` or `.zip` file. If
   it goes wrong, the app explains why in an **Import error**.
+
+### Making your own template
+{: #sjabloon-maken-en}
+
+A template is a zip file containing `template.json` and, if you like, images. It is
+easiest to make one on a computer.
+
+1. Download the [example](https://github.com/polderpijplijn/polderpijplijn-support/blob/main/templates/example.json) and name it `template.json`.
+2. Open it in a text editor. For `id`, enter a name of your own using only lowercase
+   letters, digits and hyphens. Then change `name`, `description`, `author` and the
+   colors.
+3. Want a background photo? Put it next to `template.json` and enter the file name at
+   `image_background`.
+4. Put `template.json` and the images together in one zip file.
+5. Move the zip file to your iPhone or iPad, for example with AirDrop or iCloud Drive,
+   and choose **Import template**. The app uses the template right away.
+
+The [full reference on GitHub](https://github.com/polderpijplijn/polderpijplijn-support/tree/main/templates) explains what each field does.
+
+Good to know:
+
+- A template has one set of colors for light and dark, so check it in both modes.
+- Your own template uses the layout of **Classic**.
+- Importing a template with the same `id` replaces the previous version.
+- To delete a template, open **Reading template** and swipe it to the left.
 
 ## Files and metadata
 {: #bestanden-en}
@@ -515,14 +567,43 @@ aus, von 2 bis 10. So bleiben einzelne Bücher mit Reihennamen aus der Übersich
 Reihen heraus. Stelle die Anzahl mit der Plus- und Minustaste neben **Ab …
 Büchern** ein.
 
-**Vorlagen.** Eine Vorlage bestimmt Farben, Schriften und Hintergründe von
-EPUB-Büchern. Die App hat zwei eingebaute Vorlagen: **Klassisch** und **Modern**.
+**Vorlagen.** Eine Vorlage verändert das Aussehen der App: die Farben, den
+Hintergrund und die Form der Karten auf der Startseite. Sie kann auch die Schrift für
+EPUB-Bücher wählen. Die App hat zwei eingebaute Vorlagen: **Klassisch** und **Modern**.
 
 - **Lesevorlage**: Wähle, welche Vorlage du verwendest. Diese Zeile erscheint, sobald
   es mehr als eine Vorlage gibt.
 - **Vorlage importieren**: Füge eine eigene Vorlage als `.grimtemplate`- oder
   `.zip`-Datei hinzu. Klappt es nicht, nennt die App den Grund in einem
   **Importfehler**.
+
+### Eine eigene Vorlage erstellen
+{: #sjabloon-maken-de}
+
+Eine Vorlage ist eine ZIP-Datei mit `template.json` und, wenn du möchtest, Bildern.
+Am einfachsten erstellst du sie am Computer.
+
+1. Lade das [Beispiel](https://github.com/polderpijplijn/polderpijplijn-support/blob/main/templates/example.json) herunter und nenne es `template.json`.
+2. Öffne es in einem Texteditor. Trage bei `id` einen eigenen Namen ein, nur mit
+   Kleinbuchstaben ohne Umlaute, Ziffern und Bindestrichen. Ändere danach `name`,
+   `description`, `author` und die Farben.
+3. Möchtest du ein Hintergrundfoto? Lege es neben `template.json` und trage den
+   Dateinamen bei `image_background` ein.
+4. Packe `template.json` und die Bilder zusammen in eine ZIP-Datei.
+5. Übertrage die ZIP-Datei auf dein iPhone oder iPad, zum Beispiel mit AirDrop oder
+   iCloud Drive, und wähle **Vorlage importieren**. Die App verwendet die Vorlage
+   sofort.
+
+Was jedes Feld bewirkt, steht in der [vollständigen Beschreibung auf GitHub](https://github.com/polderpijplijn/polderpijplijn-support/tree/main/templates)
+(Englisch).
+
+Gut zu wissen:
+
+- Eine Vorlage hat einen Farbsatz für Hell und Dunkel. Sieh sie dir also in beiden
+  Modi an.
+- Eine eigene Vorlage verwendet das Layout von **Klassisch**.
+- Importierst du eine Vorlage mit derselben `id`, ersetzt sie die vorherige Version.
+- Zum Löschen öffnest du **Lesevorlage** und wischst die Vorlage nach links.
 
 ## Dateien und Metadaten
 {: #bestanden-de}
