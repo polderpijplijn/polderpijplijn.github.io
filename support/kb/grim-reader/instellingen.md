@@ -77,7 +77,8 @@ Goed om te weten:
   standen.
 - Een eigen sjabloon gebruikt de indeling van **Klassiek**.
 - Importeer je een sjabloon met dezelfde `id`, dan vervangt het de vorige versie.
-- Verwijderen doe je bij **Lees-sjabloon**: veeg het sjabloon naar links.
+- Verwijderen doe je bij **Lees-sjabloon**: veeg het sjabloon naar links en tik op
+  **Verwijderen**.
 
 ## Bestanden en metadata
 {: #bestanden-nl}
@@ -340,7 +341,8 @@ Good to know:
 - A template has one set of colors for light and dark, so check it in both modes.
 - Your own template uses the layout of **Classic**.
 - Importing a template with the same `id` replaces the previous version.
-- To delete a template, open **Reading template** and swipe it to the left.
+- To delete a template, open **Reading template**, swipe it to the left and tap
+  **Delete**.
 
 ## Files and metadata
 {: #bestanden-en}
@@ -603,7 +605,8 @@ Gut zu wissen:
   Modi an.
 - Eine eigene Vorlage verwendet das Layout von **Klassisch**.
 - Importierst du eine Vorlage mit derselben `id`, ersetzt sie die vorherige Version.
-- Zum Löschen öffnest du **Lesevorlage** und wischst die Vorlage nach links.
+- Zum Löschen öffnest du **Lesevorlage**, wischst die Vorlage nach links und
+  tippst auf **Löschen**.
 
 ## Dateien und Metadaten
 {: #bestanden-de}
